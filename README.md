@@ -18,7 +18,7 @@ Built for the UNVII Flutter Developer assessment (Round 1).
 
 ## Run the app
 
-Built and tested with Flutter 3.50 (Dart 3.14). Check your setup with `flutter doctor`.
+Tested with Flutter 3.47 (iOS simulator) and 3.50 (web). Check your setup with `flutter doctor`.
 
 ```bash
 git clone https://github.com/ajamanjain/flutter-assessment-amanjain.git
