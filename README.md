@@ -18,7 +18,7 @@ Built for the UNVII Flutter Developer assessment (Round 1).
 
 ## Run the app
 
-You need the Flutter SDK with Dart 3.8 or newer. Check your setup with `flutter doctor`.
+Built and tested with Flutter 3.50 (Dart 3.14). Check your setup with `flutter doctor`.
 
 ```bash
 git clone https://github.com/ajamanjain/flutter-assessment-amanjain.git
